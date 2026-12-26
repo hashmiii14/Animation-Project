@@ -2,9 +2,9 @@
 
 A collection of smooth, modern web animations built with pure HTML and CSS — no frameworks, no dependencies.
 
-🔗 **Live Demo:** [https://animationmotion.netlify.app/](https://animationmotion.netlify.app/)
+## 🚀 Live Preview
 
----
+👉 <a href="https://animationmotion.netlify.app/" target="_blank"><strong>View Live on Netlify</strong></a>
 
 ## ✨ Features
 
